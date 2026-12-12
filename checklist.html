@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checklist builder | IEC, GMCH-32 Chandigarh</title>
+  <meta name="description" content="Build a printable list of the documents to submit to the GMCH-32 IEC for your type of study.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><strong>Institutional Ethics Committee</strong><span>Government Medical College &amp; Hospital, Sector 32, Chandigarh &middot; Help for investigators</span></a>
+    </div>
+  </header>
+  <nav class="site-nav" aria-label="Main">
+    <div class="wrap">
+      <details open>
+        <summary>Menu</summary>
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="route.html">Review route</a></li>
+        <li><a href="checklist.html" aria-current="page">Checklist builder</a></li>
+        <li><a href="forms.html">Forms</a></li>
+        <li><a href="submit.html">How to submit</a></li>
+        <li><a href="after-approval.html">After approval</a></li>
+        <li><a href="consent.html">Consent</a></li>
+        <li><a href="calendar.html">Meeting dates</a></li>
+        <li><a href="faq.html">FAQs</a></li>
+        <li><a href="contact.html">Contact and links</a></li>
+        <li><a href="changes.html">What changed</a></li>
+        </ul>
+      </details>
+    </div>
+  </nav>
+  <main id="main">
+    <h1>Checklist builder</h1>
+    <p class="lead">Tick what applies to your study. The list of documents to submit updates as you go, numbered to match the Submission Checklist (F-18) that you sign and put on top of your package.</p>
+    <p class="small">Not sure of the route or category? Use <a href="route.html">Which review route applies?</a> first; it fills in this page for you.</p>
+
+    <noscript><div class="warn"><p>This tool needs JavaScript. Use the <a href="downloads/01_Submission_Checklists_by_Study_Type.docx">Submission Checklists</a> (Word) and <a href="downloads/F-18_Submission_checklist.docx">F-18</a> instead.</p></div></noscript>
+
+    <form id="cl-form" class="no-print" autocomplete="off">
+      <fieldset>
+        <legend>1. Whose project is it?</legend>
+        <label class="opt"><input type="radio" name="who" value="thesis"><span>Postgraduate or super-specialty thesis</span></label>
+        <label class="opt"><input type="radio" name="who" value="faculty"><span>Faculty project (funded or unfunded)</span></label>
+        <label class="opt"><input type="radio" name="who" value="student"><span>Another student project (not a thesis)</span></label>
+        <label class="opt"><input type="radio" name="who" value="other"><span>Someone else (resident's non-thesis project, staff, or external investigator)</span></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>2. Regulatory category (SOP 08)</legend>
+        <label class="opt"><input type="radio" name="cat" value="A"><span>A: regulatory clinical trial, BA/BE study or device investigation <small class="small">Needs CDSCO (CLA) permission.</small></span></label>
+        <label class="opt"><input type="radio" name="cat" value="B"><span>B: academic clinical trial (Rule 28) <small class="small">Approved drug for a new indication, route, dose or dosage form.</small></span></label>
+        <label class="opt"><input type="radio" name="cat" value="C"><span>C: other interventional research <small class="small">Procedures, strategies, behavioural or nutritional interventions, approved drugs within their approved use.</small></span></label>
+        <label class="opt"><input type="radio" name="cat" value="D"><span>D: non-interventional research <small class="small">Observational, survey, record review, diagnostic accuracy, qualitative, biobank, genetic.</small></span></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>3. Participants and consent</legend>
+        <label class="opt"><input type="checkbox" name="prospective"><span>I will recruit participants (prospective study)</span></label>
+        <label class="opt"><input type="checkbox" name="noconsent"><span>No consent documents: I am asking for exemption, or for a waiver of consent</span></label>
+        <label class="opt"><input type="checkbox" name="minors"><span>Participants include children below 18 years</span></label>
+        <label class="opt"><input type="checkbox" name="lar"><span>Some adult participants cannot consent for themselves (consent from a legally acceptable representative)</span></label>
+        <label class="opt"><input type="checkbox" name="illiterate"><span>Some participants or representatives cannot read or write</span></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>4. Study features</legend>
+        <label class="opt"><input type="checkbox" name="drug"><span>A drug, vaccine, biological product or medical device is used or tested</span></label>
+        <label class="opt"><input type="checkbox" name="morerisk"><span>More than minimal risk (including a minor increase over minimal risk)</span></label>
+        <label class="opt"><input type="checkbox" name="funded"><span>External funding (government agency, foundation, international agency or industry)</span></label>
+        <label class="opt"><input type="checkbox" name="sponsor"><span>Sponsored study (sponsor, investigator and institution sign an agreement)</span></label>
+        <label class="opt"><input type="checkbox" name="foreign"><span>Foreign funding or international collaboration, or samples sent outside India</span></label>
+        <label class="opt"><input type="checkbox" name="special"><span>Stem cells, gene therapy, radiation, or transfer of genetic material</span></label>
+        <label class="opt"><input type="checkbox" name="ctri"><span>Already registered with CTRI</span></label>
+        <label class="opt"><input type="checkbox" name="request"><span>I am asking for exemption, expedited review or Thesis Sub-committee review</span></label>
+        <label class="opt"><input type="checkbox" name="external"><span>The principal investigator is not from GMCH-32</span></label>
+        <label class="opt"><input type="checkbox" name="resub"><span>This study was reviewed before by another ethics committee or regulator (including a negative decision)</span></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>5. Multicentre study</legend>
+        <label class="opt"><input type="radio" name="mc" value="no" checked><span>No, GMCH-32 is the only site</span></label>
+        <label class="opt"><input type="radio" name="mc" value="lead"><span>Yes, and GMCH-32 is the coordinating (nodal) site</span></label>
+        <label class="opt"><input type="radio" name="mc" value="site"><span>Yes, GMCH-32 is a participating site and another institution is the nodal site</span></label>
+        <div id="mc-more" class="hint">
+          <label class="opt"><input type="checkbox" name="agency"><span>A funding agency (for example ICMR, DBT, DST or CSIR) reviewed the science</span></label>
+          <label class="opt"><input type="checkbox" name="singleec"><span>The funder or sponsor requires single ethics review (SOP 24 &sect;2)</span></label>
+        </div>
+      </fieldset>
+      <div class="btn-row"><button type="reset" class="btn secondary">Clear all</button></div>
+    </form>
+
+    <section id="cl-out" aria-live="polite">
+      <p class="small">Choose the project type and category to see your checklist.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Based on the IEC SOP Manual and Forms and Templates, version 2.0, adopted by the IEC on 12.12.2026 and in force from 15.12.2026. Where this site and an SOP differ, the SOP applies.</p>
+      <p>IEC office: 6th Floor, E-Block, GMCH, Sector 32, Chandigarh &middot; Phone 0172-2505703 &middot; E-mail <a href="mailto:iec.gmch32@gmail.com">iec.gmch32@gmail.com</a></p>
+      <p>Page last updated 12.12.2026.</p>
+    </div>
+  </footer>
+  <script src="assets/checklist.js"></script>
+  <script src="assets/site.js"></script>
+</body>
+</html>
